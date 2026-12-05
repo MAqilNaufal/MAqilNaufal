@@ -20,14 +20,6 @@
 | **Data & analytics** | Dashboards, data pipelines and reporting that turn metrics into decisions. |
 | **Growth engineering** | Technical SEO, measurement, tracking and marketing automation. |
 
-## Selected work
-
-| Project | Description |
-| :--- | :--- |
-| [Data Analytics Portfolio](https://github.com/MAqilNaufal/DataAnalyticPortfolio) | A collection of data analytics projects. |
-| [Personal Portfolio](https://github.com/MAqilNaufal/MAqilNaufal.github.io) | My personal website and web portfolio. |
-| [Documentary Editorial Skill](https://github.com/MAqilNaufal/athletic-interest-skill) | An evidence-led workflow for documentary research, scripting and production. |
-
 ## Toolbox
 
 | Domain | Technologies |
