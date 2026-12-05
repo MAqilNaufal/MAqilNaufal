@@ -4,7 +4,9 @@
 
 # Muhamad Aqil Naufal
 
-**I build the web experiences, data systems and automations behind better marketing decisions.**
+**Web, data, automation & F1 enjoyer.**
+
+I build things for the web, make sense of data, and spend race weekends watching cars go in circles.
 
 [Portfolio](https://maqilnaufal.my.id) · [LinkedIn](https://www.linkedin.com/in/maqilnaufal/) · [Medium](https://medium.com/@maqilnaufal) · [Email](mailto:maqilnaufal@outlook.com)
 
@@ -47,7 +49,7 @@
 
 <div align="center">
 
-**Build things that work. Measure what matters.**
+**Probably debugging something or watching F1.**
 
 <img src="https://komarev.com/ghpvc/?username=MAqilNaufal&style=flat-square&color=7aa2f7&label=profile+views" alt="Profile views" />
 
