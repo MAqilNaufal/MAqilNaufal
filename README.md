@@ -8,9 +8,22 @@
 
 [Portfolio](https://maqilnaufal.my.id) · [LinkedIn](https://www.linkedin.com/in/maqilnaufal/) · [Medium](https://medium.com/@maqilnaufal) · [Email](mailto:maqilnaufal@outlook.com)
 
-<img width="520" src="assets/info-card.svg" alt="Animated terminal showing my developer profile and contribution activity" />
-
 </div>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img width="100%" src="assets/info-card.svg" alt="Animated terminal showing my developer profile and contribution activity" />
+    </td>
+    <td width="50%" valign="top">
+      <img width="100%" alt="GitHub contribution statistics" src="https://github-readme-stats-inky-rho-57.vercel.app/api?username=MAqilNaufal&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&card_width=440" />
+      <br />
+      <img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=MAqilNaufal&hide_border=true&theme=tokyonight" />
+      <br />
+      <img width="100%" alt="Most used languages" src="https://github-readme-stats-inky-rho-57.vercel.app/api/top-langs/?username=MAqilNaufal&hide_border=true&count_private=true&layout=compact&langs_count=8&theme=tokyonight&card_width=460" />
+    </td>
+  </tr>
+</table>
 
 ## What I do
 
@@ -29,14 +42,6 @@
 | Growth | GA4 · Google Tag Manager · Technical SEO |
 | Workflow | Node.js · n8n · Docker · GitHub Actions · Figma |
 
-## GitHub activity
-
-<div align="center">
-  <img height="165" alt="GitHub contribution statistics" src="https://github-readme-stats-inky-rho-57.vercel.app/api?username=MAqilNaufal&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&card_width=440" />
-  <img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com?user=MAqilNaufal&hide_border=true&theme=tokyonight" />
-  <br />
-  <img height="165" alt="Most used languages" src="https://github-readme-stats-inky-rho-57.vercel.app/api/top-langs/?username=MAqilNaufal&hide_border=true&count_private=true&layout=compact&langs_count=8&theme=tokyonight&card_width=460" />
-</div>
 
 ---
 
