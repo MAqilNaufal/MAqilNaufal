@@ -6,9 +6,11 @@ https://github.com/users/<user>/contributions, so no API token is needed.
 Run with no args.
 """
 
+import base64
 import os
 import re
 import urllib.request
+import xml.etree.ElementTree as ET
 
 USER = os.environ.get("PROFILE_USER", "MAqilNaufal")
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets")
@@ -117,10 +119,57 @@ text{{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:14px
 </svg>'''
 
 
+
+def render_activity(width=520, height=660):
+    """Combine the three stats cards into one self-contained wrapping image."""
+    urls = [
+        "https://github-readme-stats-inky-rho-57.vercel.app/api?username=MAqilNaufal&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&disable_animations=true&card_width=495",
+        "https://streak-stats.demolab.com?user=MAqilNaufal&hide_border=true&theme=tokyonight&disable_animations=true",
+        "https://github-readme-stats-inky-rho-57.vercel.app/api/top-langs/?username=MAqilNaufal&hide_border=true&count_private=true&layout=compact&langs_count=8&theme=tokyonight&disable_animations=true&card_width=460",
+    ]
+    sources = []
+    for url in urls:
+        req = urllib.request.Request(url, headers={"User-Agent": "profile-art/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as response:
+            data = response.read(2_000_001)
+        if len(data) > 2_000_000:
+            raise ValueError("Stats SVG is unexpectedly large")
+        root = ET.fromstring(data)
+        if root.tag != "{http://www.w3.org/2000/svg}svg":
+            raise ValueError("Stats endpoint did not return SVG")
+        if re.search(rb"something went wrong|rate limit exceeded|could not fetch", data, re.I):
+            raise ValueError("Stats service returned an error card")
+        _, _, w, h = map(float, root.attrib["viewBox"].split())
+        if w <= 0 or h <= 0:
+            raise ValueError("Invalid stats SVG dimensions")
+        sources.append((base64.b64encode(data).decode("ascii"), h / w))
+
+    gap = 5
+    available = height - gap * (len(sources) - 1)
+    total_ratio = sum(ratio for _, ratio in sources)
+    y = 0.0
+    images = []
+    for encoded, ratio in sources:
+        h = available * ratio / total_ratio
+        images.append(
+            f'<image x="0" y="{y:.3f}" width="{width}" height="{h:.3f}" '
+            f'preserveAspectRatio="none" href="data:image/svg+xml;base64,{encoded}"/>'
+        )
+        y += h + gap
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" role="img" aria-label="GitHub stats, streak and top languages">'
+        + "".join(images) + "</svg>"
+    )
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     stats = fetch_stats()
     svg = render(stats)
+    activity = render_activity()
+    with open(os.path.join(OUT, "activity-card.svg"), "w") as f:
+        f.write(activity)
     with open(os.path.join(OUT, "info-card.svg"), "w") as f:
         f.write(svg)
     print(f"wrote info-card.svg ({len(svg)} bytes) {stats}")
