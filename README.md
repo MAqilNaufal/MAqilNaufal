@@ -1,16 +1,12 @@
-<div align="center">
-
-<img src="https://img.shields.io/badge/WEB%20%2F%20DATA%20%2F%20AUTOMATION-1a1b27?style=flat-square&color=1a1b27&labelColor=1a1b27" alt="Web, data and automation" />
+<img width="100%" src="assets/profile-cover.svg" alt="Personal profile cover: Build. Analyze. Repeat." />
 
 # Muhamad Aqil Naufal
 
-**Web, data, automation & F1 enjoyer.**
+**Web & Data Developer · Automation · F1 enjoyer**
 
 I build things for the web, make sense of data, and spend race weekends watching cars go in circles.
 
 [Portfolio](https://maqilnaufal.my.id) · [LinkedIn](https://www.linkedin.com/in/maqilnaufal/) · [Medium](https://medium.com/@maqilnaufal) · [Email](mailto:maqilnaufal@outlook.com)
-
-</div>
 
 <table width="100%">
   <tr>
