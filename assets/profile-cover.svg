@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title desc">
+  <title id="title">Aqil's profile cover</title>
+  <desc id="desc">Tokyo Night inspired cover with an abstract race circuit and the words Build, analyze, repeat.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#24283b"/>
+      <stop offset="1" stop-color="#151620"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#7aa2f7" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="checks" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0h16v16H0zM16 16h16v16H16z" fill="#a9b1d6" opacity=".16"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="252" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="252" fill="url(#bg)"/>
+    <rect width="1200" height="252" fill="url(#grid)"/>
+    <path d="M885 -50L1140 302M917 -50L1172 302" stroke="#7aa2f7" stroke-width="2" opacity=".14"/>
+    <path d="M1030 -35L1200 188V252H1130L915 -35Z" fill="url(#checks)" opacity=".65"/>
+    <g transform="translate(758 35)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 145L95 145Q118 145 126 119L144 59Q150 33 178 33H270Q294 33 294 57V82Q294 103 272 103H245Q222 103 222 126V145Q222 164 202 164H153Q132 164 114 180L103 190H42Q20 190 20 168Z" stroke="#10121c" stroke-width="20"/>
+      <path d="M20 145L95 145Q118 145 126 119L144 59Q150 33 178 33H270Q294 33 294 57V82Q294 103 272 103H245Q222 103 222 126V145Q222 164 202 164H153Q132 164 114 180L103 190H42Q20 190 20 168Z" stroke="#7aa2f7" stroke-width="5"/>
+      <path d="M20 145H95Q118 145 126 119L144 59" stroke="#bb9af7" stroke-width="5"/>
+      <path d="M52 137V153M59 137V153" stroke="#e0af68" stroke-width="3"/>
+    </g>
+    <g font-family="ui-monospace,Consolas,monospace">
+      <text x="62" y="57" font-size="15" letter-spacing="4" fill="#9ece6a">MAQILNAUFAL / PERSONAL SPACE</text>
+      <text x="58" y="125" font-size="49" font-weight="700" fill="#c0caf5">Build. Analyze.</text>
+      <text x="58" y="183" font-size="49" font-weight="700" fill="#7aa2f7">Repeat.</text>
+      <text x="62" y="220" font-size="14" letter-spacing="2" fill="#a9b1d6">CODE  /  DATA  /  RACE WEEKENDS</text>
+    </g>
+    <rect x="0" y="0" width="6" height="252" fill="#7aa2f7"/>
+  </g>
+</svg>
