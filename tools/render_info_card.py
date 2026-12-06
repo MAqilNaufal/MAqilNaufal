@@ -78,7 +78,7 @@ def render(stats, width=520):
         ("", "", None),  # spacer before the trailing prompt
     ]
 
-    pad, top, line_h = 24, 62, 24
+    pad, top, line_h = 24, 62, 41
     height = round(top + len(rows) * line_h + pad)
 
     body = [
@@ -93,7 +93,7 @@ def render(stats, width=520):
         body.append(
             f'<g class="r" style="animation-delay:{0.3 + i * 0.07:.2f}s">'
             f'<text class="k" x="{pad}" y="{y}">{esc(k)}</text>'
-            f'<text x="{pad + 96}" y="{y}" fill="{color}">{esc(v)}</text></g>')
+            f'<text x="{width - pad}" y="{y}" text-anchor="end" fill="{color}">{esc(v)}</text></g>')
 
     # trailing prompt, so the card ends on a live terminal rather than dead space.
     # The cursor is a tspan in the text flow, which sidesteps guessing glyph widths.
@@ -104,7 +104,7 @@ def render(stats, width=520):
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Profile summary for {USER}">
 <style>
-text{{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px}}
+text{{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:14px}}
 .p{{fill:{GREEN}}}
 .k{{fill:{DIM}}}
 .r{{opacity:0;animation:in .5s ease-out forwards}}
