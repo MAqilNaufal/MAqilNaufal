@@ -6,8 +6,6 @@
 
 I build things for the web, make sense of data, and spend race weekends watching cars go in circles.
 
-[Portfolio](https://maqilnaufal.my.id) · [LinkedIn](https://www.linkedin.com/in/maqilnaufal/) · [Medium](https://medium.com/@maqilnaufal) · [Email](mailto:maqilnaufal@outlook.com)
-
 <p align="center">
   <img width="390" src="assets/info-card.svg" alt="Animated terminal showing my developer profile and contribution activity" />
   <img width="390" src="assets/activity-card.svg" alt="GitHub contribution statistics, current streak and top languages" />
@@ -36,6 +34,14 @@ I build things for the web, make sense of data, and spend race weekends watching
 <div align="center">
 
 **Probably debugging something or watching F1.**
+
+<a href="https://maqilnaufal.my.id" title="Portfolio"><img width="26" height="26" src="https://api.iconify.design/mdi/web.svg?color=%237aa2f7" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/maqilnaufal/" title="LinkedIn"><img width="26" height="26" src="https://api.iconify.design/mdi/linkedin.svg?color=%237aa2f7" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://medium.com/@maqilnaufal" title="Medium"><img width="26" height="26" src="https://api.iconify.design/simple-icons/medium.svg?color=%237aa2f7" alt="Medium" /></a>
+&nbsp;
+<a href="mailto:maqilnaufal@outlook.com" title="Email"><img width="26" height="26" src="https://api.iconify.design/mdi/email-outline.svg?color=%237aa2f7" alt="Email" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=MAqilNaufal&style=flat-square&color=7aa2f7&label=profile+views" alt="Profile views" />
 
