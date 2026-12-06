@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="422" viewBox="0 0 520 422" role="img" aria-label="Profile summary for MAqilNaufal">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="660" viewBox="0 0 520 660" role="img" aria-label="Profile summary for MAqilNaufal">
 <style>
-text{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px}
+text{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:14px}
 .p{fill:#9ece6a}
 .k{fill:#565f89}
 .r{opacity:0;animation:in .5s ease-out forwards}
@@ -11,16 +11,16 @@ text{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px}
 <rect width="100%" height="100%" rx="8" fill="#1a1b27"/>
 <text class="p" x="24" y="30">MAqilNaufal@github <tspan fill="#565f89">~ $</tspan> <tspan fill="#e0af68">neofetch</tspan></text>
 <line x1="24" y1="40" x2="496" y2="40" stroke="#565f89" stroke-opacity=".35"/>
-<g class="r" style="animation-delay:0.30s"><text class="k" x="24" y="62">name</text><text x="120" y="62" fill="#7aa2f7">Muhamad Aqil Naufal</text></g>
-<g class="r" style="animation-delay:0.37s"><text class="k" x="24" y="86">role</text><text x="120" y="86" fill="#a9b1d6">Web &amp; Data Developer</text></g>
-<g class="r" style="animation-delay:0.44s"><text class="k" x="24" y="110">focus</text><text x="120" y="110" fill="#a9b1d6">Marketing sites · SEO · analytics</text></g>
-<g class="r" style="animation-delay:0.51s"><text class="k" x="24" y="134">stack</text><text x="120" y="134" fill="#a9b1d6">Python · TypeScript · SQL · Next.js</text></g>
-<g class="r" style="animation-delay:0.58s"><text class="k" x="24" y="158">data</text><text x="120" y="158" fill="#a9b1d6">BigQuery · Power BI · Supabase</text></g>
-<g class="r" style="animation-delay:0.65s"><text class="k" x="24" y="182">infra</text><text x="120" y="182" fill="#a9b1d6">Docker · n8n · GitHub Actions</text></g>
-<g class="r" style="animation-delay:0.79s"><text class="k" x="24" y="230">commits</text><text x="120" y="230" fill="#9ece6a">4,421 in the last year</text></g>
-<g class="r" style="animation-delay:0.86s"><text class="k" x="24" y="254">active</text><text x="120" y="254" fill="#9ece6a">195 days · 54 day streak</text></g>
-<g class="r" style="animation-delay:0.93s"><text class="k" x="24" y="278">busiest</text><text x="120" y="278" fill="#9ece6a">196 contributions in one day</text></g>
-<g class="r" style="animation-delay:1.07s"><text class="k" x="24" y="326">web</text><text x="120" y="326" fill="#bb9af7">maqilnaufal.my.id</text></g>
-<g class="r" style="animation-delay:1.14s"><text class="k" x="24" y="350">linkedin</text><text x="120" y="350" fill="#bb9af7">in/maqilnaufal</text></g>
-<g class="r" style="animation-delay:1.28s"><text class="p" x="24" y="398">MAqilNaufal@github <tspan fill="#565f89">~ $</tspan> <tspan class="cur" fill="#a9b1d6">█</tspan></text></g>
+<g class="r" style="animation-delay:0.30s"><text class="k" x="24" y="62">name</text><text x="496" y="62" text-anchor="end" fill="#7aa2f7">Muhamad Aqil Naufal</text></g>
+<g class="r" style="animation-delay:0.37s"><text class="k" x="24" y="103">role</text><text x="496" y="103" text-anchor="end" fill="#a9b1d6">Web &amp; Data Developer</text></g>
+<g class="r" style="animation-delay:0.44s"><text class="k" x="24" y="144">focus</text><text x="496" y="144" text-anchor="end" fill="#a9b1d6">Marketing sites · SEO · analytics</text></g>
+<g class="r" style="animation-delay:0.51s"><text class="k" x="24" y="185">stack</text><text x="496" y="185" text-anchor="end" fill="#a9b1d6">Python · TypeScript · SQL · Next.js</text></g>
+<g class="r" style="animation-delay:0.58s"><text class="k" x="24" y="226">data</text><text x="496" y="226" text-anchor="end" fill="#a9b1d6">BigQuery · Power BI · Supabase</text></g>
+<g class="r" style="animation-delay:0.65s"><text class="k" x="24" y="267">infra</text><text x="496" y="267" text-anchor="end" fill="#a9b1d6">Docker · n8n · GitHub Actions</text></g>
+<g class="r" style="animation-delay:0.79s"><text class="k" x="24" y="349">commits</text><text x="496" y="349" text-anchor="end" fill="#9ece6a">4,421 in the last year</text></g>
+<g class="r" style="animation-delay:0.86s"><text class="k" x="24" y="390">active</text><text x="496" y="390" text-anchor="end" fill="#9ece6a">195 days · 54 day streak</text></g>
+<g class="r" style="animation-delay:0.93s"><text class="k" x="24" y="431">busiest</text><text x="496" y="431" text-anchor="end" fill="#9ece6a">196 contributions in one day</text></g>
+<g class="r" style="animation-delay:1.07s"><text class="k" x="24" y="513">web</text><text x="496" y="513" text-anchor="end" fill="#bb9af7">maqilnaufal.my.id</text></g>
+<g class="r" style="animation-delay:1.14s"><text class="k" x="24" y="554">linkedin</text><text x="496" y="554" text-anchor="end" fill="#bb9af7">in/maqilnaufal</text></g>
+<g class="r" style="animation-delay:1.28s"><text class="p" x="24" y="636">MAqilNaufal@github <tspan fill="#565f89">~ $</tspan> <tspan class="cur" fill="#a9b1d6">█</tspan></text></g>
 </svg>
